@@ -1,0 +1,8 @@
+{"status":"ok"}
+{"languages":{"en":"English","ar":"العربية","fr":"Français"},"max_bytes":209715200,"max_seconds":1800,"poll_seconds":4,"version":"1.0"}
+Unauthenticated capabilities: 401
+Unsupported target: 400
+Missing job: 404
+
+No-audio fixture queued: beea948405e64ceb9b68e1a5ae847ff0
+No-audio fixture correctly rejected: no_audio
